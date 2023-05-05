@@ -7,11 +7,11 @@ This document will look at working with GitHub desktop, VSCode (terminal and ext
 ### GitHub Desktop
 1. Check that you are the correct repository in the top left.
 2. Check that you are in the correct branch
-    * you can create a branch if you feel you need to, however ensure that the branch doesn't already exist.
-    * when creating branches name correctly:
-        ** feature branches get feature/branchname
-        ** front end branches get front-end/branchname
-        ** etc.
+    - you can create a branch if you feel you need to, however ensure that the branch doesn't already exist.
+    - when creating branches name correctly:
+        - feature branches get feature/branchname
+        - front end branches get front-end/branchname
+        - etc.
 3. If there are local changes to the branch pull them. (Big blue "pull" notification)
 4. Fetching origin will fetch any changes to the remote repo. (Won't download just checking if there are updates)
 5. Open in VS Code (button in the middle)
