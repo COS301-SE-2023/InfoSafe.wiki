@@ -37,7 +37,14 @@ This document will look at working with GitHub desktop, VS Code (terminal and ex
 10. You can stash, stage and commit your changes in the source control tab.
 11. VS Code also provides an interface to view merge conflicts.
 ### Jetbrains IntelliJ
-1. 
+1. Download the IntelliJ Ultimate edition from the Jetbrains website:
+```
+https://www.jetbrains.com/idea/download/#section=windows
+```
+2. When launching IntelliJ for the first time, press the login link at the bottom left of the popup.
+3. Login using your student email and password
+4. On the welcome page click the "Get from VCS" option.
+5. Enter the repository URL and choose where to save the project locally.
 
 #### Merge conflicts
 If you run into a merge conflict message, and you don't understand the conflicts once viewing them,
