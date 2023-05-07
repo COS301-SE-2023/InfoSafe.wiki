@@ -45,6 +45,12 @@ https://www.jetbrains.com/idea/download/#section=windows
 3. Login using your student email and password
 4. On the welcome page click the "Get from VCS" option.
 5. Enter the repository URL and choose where to save the project locally.
+6. Check that you are in the correct branch. The current branch is shown on the bottom right of IntelliJ.
+7. By clicking on the branch you can also change to another branch or even create a new one to work on.
+8. To fetch and pull updates from the repo, simply click the blue arrow on the top right and select the "merge incoming changes" option.
+9. To commit changes, simply click the green check symbol on the top right corner. This will bring up a changes tab on the left where you can see the 
+   modified/added data. Also provide a Short and detailed commit message that states what you have changed.
+10. Either commit and push directly to the branch or commit and push later by clicking the green arrow on the top right corner of IntelliJ. 
 
 #### Merge conflicts
 If you run into a merge conflict message, and you don't understand the conflicts once viewing them,
