@@ -52,7 +52,7 @@ https://www.jetbrains.com/idea/download/#section=windows
    modified/added data. Also provide a Short and detailed commit message that states what you have changed.
 10. Either commit and push directly to the branch or commit and push later by clicking the green arrow on the top right corner of IntelliJ. 
 
-#### Merge conflicts
+## Merge conflicts
 If you run into a merge conflict message, and you don't understand the conflicts once viewing them,
 contact the person who may be responsible for the changes (can be view in commit history) or contact the project manager.
 
