@@ -1,4 +1,4 @@
-## General Rules
+# General Rules
 1. Do not commit anything to main/master unless widely discussed with others and everyone has agreed.
 2. If you have a merge conflict or any issue don't just delete, ask someone for help.
 
