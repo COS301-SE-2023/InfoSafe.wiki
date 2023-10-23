@@ -11,7 +11,7 @@ Please use the links below to navigate our wiki page and explore the content mad
 * [Project Management Tools](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Management-Tools)
 * [Project Research](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Research)
 * [System Deployment](https://github.com/COS301-SE-2023/InfoSafe/wiki/System-Deployment)
-* [Project Tutorial]()
+* [Project Tutorial](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Tutorial)
 * [Download Project and Installation]()
 * [Organization](https://github.com/COS301-SE-2023/InfoSafe/wiki/GitHub-Structure,-Organization-and-Management)
 * [Using Github](https://github.com/COS301-SE-2023/InfoSafe/wiki/Using-GitHub)
