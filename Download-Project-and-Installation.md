@@ -24,3 +24,5 @@ You will need to create your own repository and clone the InfoSafe repository in
 In your IDE terminal, change your directory to "frontend/infosafe_frontend". Type "npm install" and hit enter to install all frontend dependencies and packages then type "npm start" and hit enter to launch the frontend. In your IDE click the green start button (▶️) to start the backend.
 
 ### Installation Guide
+
+[![Installation Guide](https://github.com/COS301-SE-2023/InfoSafe/blob/dev/documentation/images/install.png)](https://drive.google.com/file/d/1X4otCHU1gwwEGCD-CSkKgqC63RlrXPku/view?usp=share_link)
