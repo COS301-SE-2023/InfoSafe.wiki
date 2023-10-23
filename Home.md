@@ -8,7 +8,7 @@ Users will be assigned certain roles when their profile has been created on the 
 Please use the links below to navigate our wiki page and explore the content made available to you.
 
 * [Demo Videos](https://github.com/COS301-SE-2023/InfoSafe/wiki/Demo-Videos)
-* [Project Management Tools]()
+* [Project Management Tools](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Management-Tools)
 * [Project Research]()
 * [System Deployment]()
 * [Project Tutorial]()
