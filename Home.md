@@ -9,7 +9,7 @@ Please use the links below to navigate our wiki page and explore the content mad
 
 * [Demo Videos](https://github.com/COS301-SE-2023/InfoSafe/wiki/Demo-Videos)
 * [Project Management Tools](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Management-Tools)
-* [Project Research]()
+* [Project Research](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Research)
 * [System Deployment]()
 * [Project Tutorial]()
 * [Download Project and Installation]()
