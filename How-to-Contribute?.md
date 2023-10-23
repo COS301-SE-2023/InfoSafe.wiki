@@ -1,6 +1,6 @@
 # Contributing to InfoSafe
 
-Welcome! This page will guide you through the process of contributing and help you get started.
+Welcome! This page will guide you through the process of contributing and help you get started. You can also view the file [here](https://github.com/COS301-SE-2023/InfoSafe/blob/dev/CONTRIBUTING.md).
 
 ### How Can I Contribute?
 There are several ways you can contribute to the project:
