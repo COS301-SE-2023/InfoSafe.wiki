@@ -17,4 +17,4 @@ Please use the links below to navigate our wiki page and explore the content mad
 * [Using Github](https://github.com/COS301-SE-2023/InfoSafe/wiki/Using-GitHub)
 * [Workflow and Branching Strategy](https://github.com/COS301-SE-2023/InfoSafe/wiki/Workflow-and-Branching-Strategy)
 * [Linting](https://github.com/COS301-SE-2023/InfoSafe/wiki/Linting)
-* [How to Contribute?]()
+* [How to Contribute?](https://github.com/COS301-SE-2023/InfoSafe/wiki/How-to-Contribute%3F)
