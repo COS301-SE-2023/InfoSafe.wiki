@@ -10,8 +10,8 @@ We used the Google Suite to collaborate on documents with our clients as well as
 Our GitHub Project Board can be found [here](https://github.com/orgs/COS301-SE-2023/projects/17).
 
 ### Team Meetings
-All our recorded meetings can be found under our group [here](https://clickup.up.ac.za/ultra/courses/_158522_1/cl/outline).
+All our recorded meetings can be found under our group on Blackboard [here](https://clickup.up.ac.za/ultra/courses/_158522_1/cl/outline).
 
 ### Team Journal
-Our Team Journal can be found under our group [here](https://clickup.up.ac.za/ultra/courses/_158522_1/cl/outline).
+Our Team Journal can be found under our group on Blackboard [here](https://clickup.up.ac.za/ultra/courses/_158522_1/cl/outline).
 
