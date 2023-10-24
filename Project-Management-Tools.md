@@ -4,7 +4,7 @@ Project boards on GitHub help us to organise and prioritise our work and tasks. 
 
 As a team, we made an arrangement to do a weekly sprint each Monday since the start of the Project. All our recordings of the sprints can be found on our Blackboard Group page as well as a brief discussion and new goals set for the week on our Team journal on Blackboard. We also had weekly/bi-weekly meetings with our clients and a meeting with our mentor when we required assistance.
 
-We used the Google Suite to collaborate on documents with our clients as well as organize and set up meetings via Google Meet. Our team also utilized a Discord server where we communicated with each other, our clients, and our mentors. We also configured this server to receive updates and notifications from our Repository. Every time a team member created an issue, activated a workflow, etc. everyone was notified of these actions.
+We used the Google Suite to collaborate on documents with our clients as well as organize and set up meetings via Google Meet. Our team also utilized a Discord server where we communicated with each other, our clients, and our mentors. We configured this server to receive updates and notifications from our GitHub Repository. Every time a team member created an issue, activated a workflow, etc. everyone was notified of these actions.
 
 ### Project Board
 Our GitHub Project Board can be found [here](https://github.com/orgs/COS301-SE-2023/projects/17).
