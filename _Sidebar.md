@@ -1,6 +1,6 @@
 ### [Home](https://github.com/COS301-SE-2023/InfoSafe/wiki)
 ### [Documentation](https://github.com/COS301-SE-2023/InfoSafe/wiki/Documentation)
-### [Demo Videos](https://github.com/COS301-SE-2023/InfoSafe/wiki/Demo-Videos)
+### [Project Demonstrations](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Demonstrations)
 ### [Project Management Tools](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Management-Tools)
 ### [Project Research](https://github.com/COS301-SE-2023/InfoSafe/wiki/Project-Research)
 ### [System Deployment](https://github.com/COS301-SE-2023/InfoSafe/wiki/System-Deployment)
