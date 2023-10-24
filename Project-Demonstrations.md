@@ -5,4 +5,4 @@ Welcome to our Project Demo page. Below you can find links to our slideshow pres
 All our video demos can be found [here]().
 
 ### Slideshow Presentations
-All our slideshow presentations can be found [here]().
+All our slideshow presentations can be found [here](https://github.com/COS301-SE-2023/InfoSafe/wiki/Slideshows).
